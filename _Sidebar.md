@@ -7,4 +7,4 @@
 ## Countermeasures
 ## Secure Architecture
 ## Conclusion
-## References
+## [References](https://github.com/jly37/ChocolateBarsAndCigars/wiki/References)
