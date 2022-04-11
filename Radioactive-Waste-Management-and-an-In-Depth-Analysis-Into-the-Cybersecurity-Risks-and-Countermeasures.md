@@ -1,9 +1,9 @@
 # Table of Contents
 ### [Introduction](#introduction-1)
 ### [The Plant Process](#the-plant-process-1)
-    #### [Nuclear Waste Facility](#nuclear-waste-facility-1)
-    #### [Nuclear Waste Types](nuclear-waste-types-1)
-    #### [Nuclear Waste Processing](nuclear-waste-processing-1)
+*  #### [Nuclear Waste Facility](#nuclear-waste-facility-1)
+*  #### [Nuclear Waste Types](nuclear-waste-types-1)
+*  #### [Nuclear Waste Processing](nuclear-waste-processing-1)
 ### [Plant Assessment]
 ### [Risks and Vulnerabilities]
 ### [Real Life Example]
