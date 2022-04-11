@@ -85,7 +85,8 @@ Nuclear process plants have been seen as huge threats to our safety. Although th
 ### References
 
 [1] “Nuclear power is the most reliable energy source and it's not even close,” Energy.gov. [Online]. Available: https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close#:~:text=As%20you%20can%20see%2C%20nuclear,the%20time%20during%20the%20year. [Accessed: 09-Apr-2022].
-  \  \
+  \
+
 [2] “U.S. Energy Information Administration - EIA - independent statistics and analysis,” Nuclear power plants - U.S. Energy Information Administration (EIA). [Online]. Available: https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php#:~:text=Nuclear%20power%20 plants%20heat%20 water,form%20smaller%20atoms%2C%20releasing%20energy. [Accessed: 09-Apr-2022].
   \
 [3] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].
