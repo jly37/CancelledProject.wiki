@@ -1,6 +1,6 @@
 ## Table of Contents
 ### [Introduction](#introduction)
-### [The Plant Process](#the-plant-process)
+### [The Plant Process](#the-plant-process-1)
 * [Nuclear Waste Facility](#nuclear-waste-facility)
 * [Nuclear Waste Types](#nuclear-waste-types)
 * [Nuclear Waste Processing](#nuclear-waste-processing)
