@@ -1,13 +1,13 @@
 # Table of Contents
 ### [Introduction](#introduction)
-### The Plant Process
-### Plant Assessment
-### Risks and Vulnerabilities
-### Real Life Example
-### Countermeasures
-### Secure Architecture
-###Conclusion
-### References
+### [The Plant Process](#the-plant-process)
+### [Plant Assessment]
+### [Risks and Vulnerabilities]
+### [Real Life Example]
+### [Countermeasures]
+### [Secure Architecture]
+### [Conclusion]
+### [References]
 
 ## Introduction
 
@@ -16,4 +16,28 @@ Nuclear power is the most reliable and efficient method of producing energy for 
 Nuclear power plants have various instruments and processes to produce energy but the core concept is identical. Nuclear power plants use steam to turn turbines that generate electricity. The heat that is generated when nuclear fission occurs is used to boil water that creates steam which powers turbines. Nuclear fission is the process of breaking down atoms which releases heat. Nuclear power plants store this heat to convert water into steam. The way that nuclear fission occurs is in the reactor with radioactive material as its fuel. This fuel is created into rods which are stacked together and placed into the water to undergo nuclear fission. [2] After the continual use of these fuel rods, they become highly radioactive and need to be disposed of properly as they have detrimental environmental and health ramifications if misplaced or mistreated. 
 
 This step of nuclear energy processing is crucial in preventing the spread of radioactive contamination and recycles the fuel cells to be reused in the energy creation process. This paper will therefore explore in depth the process of nuclear waste. We will then discuss the potential risks and vulnerabilities of a nuclear waste process. Using the Davis-Besse Nuclear Power Plant in Ohio as an example, we will list down the causes of this cybersecurity incident. Ultimately, we will give suggestions of countermeasures and network topology to outline how the power plant could be protected from potential future cyber-attacks.
+
+## The Plant Process
+
+### Nuclear Waste Facility
+
+Nuclear waste is the end product of any substance that emits radiation and cannot be reused. After fuel cells are used in a nuclear power plant, they become highly radioactive and need to be placed in secure locations underground or submerged in water to cool down. Since the cells have been heated up for so long in a power plant, they continually release heat and ionizing radiation and require cooling down. This process of losing its radioactivity is called the half-life. Specifically, the time it takes for half of the atoms to lose their radioactivity. Eventually, over time the radioactive material loses its radioactivity. Depending on how quickly the waste reaches its half-life, certain fuel materials can be reused back in the nuclear power plant or disposed of completely. [3] 
+
+### Nuclear Waste Types
+
+Nuclear waste types can be grouped into four large categories of VLLW (very low-level waste), LLW (Low-level waste), ILW (intermediate-level waste), and HLW (high-level waste). Very low-level waste is considered to not cause any harm to humans or the environment and can result from the building materials of decommissioned nuclear facilities. Usually, these types of solid materials are disposed of in safely designed landfills. Low-level waste is generated from hospitals and nuclear facilities’ waste from paper, tools, rags, clothing, needles, syringes, and tubes. This is also very minimal in the amount of radiation and these solid wastes are usually incinerated and buried at a surface level. It comprises 90% of the volume but only 1% of the radioactivity from all radioactive waste sources. Intermediate level waste comes from long-lasting materials when breaking down a nuclear facility and unlike the other types of waste require shielding to protect the environment and from humans. This can range from the taken down reactor’s cladding, resins, and sludge. These types of waste are usually solidified through concrete or bitumen and disposed of in landfills. This waste consists of 7% of the total waste volume and 4% of the radioactivity from all radioactive waste sources. High-level waste comes from spent nuclear fuel and is the type of waste that was described in the process previously. This waste is the most radioactive and requires specific shielding as well as a specific type of cooling based on the type of radioactive material. This method could be via cooling in water or underground chambers with air cooling. This waste consists of 3% of the total waste volume and 95% of the radioactivity. [4]
+ 
+The nuclear waste process can result in three different types of waste. Liquid, solid, and gaseous waste are the byproducts of a nuclear power plant. Liquid radioactive waste primarily comes from pipeline leakages, water in nuclear fuel storage pools, and decontamination solutions. [5]
+Solid waste can be building materials, used protection or physical components in the maintenance of the nuclear power plant. Gaseous waste is the radioactive result of the evaporation from the fuel cell heating cycle. 
+
+### Nuclear Waste Processing
+
+The process starts with liquid waste that results from nuclear energy processes. This liquid waste is collected and separated into high and low solids which is a process that determines how many solids it can handle. Low solids systems can handle around 10% of solids while high solids systems can handle around 35% of solids. Depending on the type of radioactive waste produced they undergo two different processes. If the waste is suitable for a low solids system, they undergo filtration using water, an ion exchanger which uses resin as a means to reduce the radiation, leaving the waste to decay in storage, and finally discharging the waste to permanently discard or to reuse in the nuclear energy process again. [6]
+ 
+During the liquid waste process, if the waste material is suitable for a high solids process, then it undergoes a process of evaporation to reduce the amount of radioactivity in other ways. After the evaporation process is complete, the liquid waste can be processed like a low solids process and the remaining radioactivity becomes a gaseous form of waste. 
+ 
+This gaseous waste undergoes a filtration process, a compression process, leaving it to decay, another filtration process before it is released into the atmosphere. 
+ 
+Solid waste is produced from the byproduct of the liquid waste disposal process or from actual physical waste that is used in a nuclear energy process plant like rags, clothes, and tools. In the process of low solids liquid waste management, when the waste undergoes the ion exchange it uses a form of resin which is a liquid-like substance that after the interaction of ions between itself and the liquid waste, absorbs and becomes a salt-like solid. This resin is reused in the liquid waste process cycle but some parts of the resin become unusable after the reuse of many cycles. This unusable resin will also be a form of solid waste that like the tools, rags, and clothes is put into a drum and sent out to a burying site set by a government agency. [6]
+
 
