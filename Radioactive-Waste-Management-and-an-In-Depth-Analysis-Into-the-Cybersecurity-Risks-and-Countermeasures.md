@@ -4,15 +4,15 @@
 * [Nuclear Waste Facility](#nuclear-waste-facility-1)
 * [Nuclear Waste Types](#nuclear-waste-types-1)
 * [Nuclear Waste Processing](#nuclear-waste-processing-1)
-### [Plant Assessment: Risk and Vulnerabilities](plant-assessment-risks-and-vulnerabilities)
-*  #### [Cyber Threats](#cyber-threats-1)
-*  #### [Risks](#risks-1)
-*  #### [Vulnerabilities](#vulnerabilities-1)
-### [Real Life Example]
-### [Countermeasures]
-### [Secure Architecture]
-### [Conclusion]
-### [References]
+#### [Plant Assessment: Risk and Vulnerabilities](plant-assessment-risks-and-vulnerabilities)
+* [Cyber Threats](#cyber-threats-1)
+* [Risks](#risks-1)
+* [Vulnerabilities](#vulnerabilities-1)
+#### [Real Life Example]
+#### [Countermeasures]
+#### [Secure Architecture]
+#### [Conclusion]
+#### [References]
 
 ## Introduction
 
