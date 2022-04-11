@@ -12,7 +12,7 @@
 * [Vulnerabilities](#vulnerabilities)
 
 [A Case Study: David-Besse Nuclear Power Plant](#a-case-study-david-besse-nuclear-power-plant)
-[Countermeasures and Solutions](#countermeasures-and-solutions)
-[Secure Network Architecture](#secure-network-architecture)
-[Conclusion](#conclusion)
+[Countermeasures and Solutions](#countermeasures-and-solutions)  \
+[Secure Network Architecture](#secure-network-architecture)  \
+[Conclusion](#conclusion)  \
 [References](#references)
