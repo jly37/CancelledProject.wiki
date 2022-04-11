@@ -84,14 +84,22 @@ Nuclear process plants have been seen as huge threats to our safety. Although th
 
 ### References
 
-[1] “Nuclear power is the most reliable energy source and it's not even close,” Energy.gov. [Online]. Available: https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close#:~:text=As%20you%20can%20see%2C%20nuclear,the%20time%20during%20the%20year. [Accessed: 09-Apr-2022].  \
-[2] “U.S. Energy Information Administration - EIA - independent statistics and analysis,” Nuclear power plants - U.S. Energy Information Administration (EIA). [Online]. Available: https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php#:~:text=Nuclear%20power%20 plants%20heat%20 water,form%20smaller%20atoms%2C%20releasing%20energy. [Accessed: 09-Apr-2022].  \
-[3] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].  \
-[4] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].  \
-[5] “Liquid radioactive waste,” Liquid Radioactive Waste - an overview | ScienceDirect Topics. [Online]. Available: https://www.sciencedirect.com/topics/engineering/liquid-radioactive-waste#:~:text=RAW%20of%20nuclear%20energy%20sector&text=The%20main%20sources%20of%20primary,regeneration%20and%20spent%20decontamination%20solutions. [Accessed: 09-Apr-2022].  \
-[6] H. Jeswani and N. Khelurkar, “Radioactive Waste Management,” A review of radioactive waste management, 2015.  \
-[7] I. Muscat, “Cyber threats, vulnerabilities, and risks,” Acunetix, 25-Feb-2021. [Online]. Available: https://www.acunetix.com/blog/articles/cyber-threats-vulnerabilities-risks/?msclkid=49a0e335b84d11ec85bbd7d5544f4288. [Accessed: 09-Apr-2022].  \
-[8] “Case profile: Davis-Besse Nuclear Power Plant,” Case Profile: Davis-Besse Nuclear Power Plant | Tofino Industrial Security Solution. [Online]. Available: https://www.tofinosecurity.com/why/Case-Profile-Davis-Besse-Nuclear-Power-Plant. [Accessed: 09-Apr-2022].  \
+[1] “Nuclear power is the most reliable energy source and it's not even close,” Energy.gov. [Online]. Available: https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close#:~:text=As%20you%20can%20see%2C%20nuclear,the%20time%20during%20the%20year. [Accessed: 09-Apr-2022].
+  \
+[2] “U.S. Energy Information Administration - EIA - independent statistics and analysis,” Nuclear power plants - U.S. Energy Information Administration (EIA). [Online]. Available: https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php#:~:text=Nuclear%20power%20 plants%20heat%20 water,form%20smaller%20atoms%2C%20releasing%20energy. [Accessed: 09-Apr-2022].
+  \
+[3] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].
+  \
+[4] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].
+  \
+[5] “Liquid radioactive waste,” Liquid Radioactive Waste - an overview | ScienceDirect Topics. [Online]. Available: https://www.sciencedirect.com/topics/engineering/liquid-radioactive-waste#:~:text=RAW%20of%20nuclear%20energy%20sector&text=The%20main%20sources%20of%20primary,regeneration%20and%20spent%20decontamination%20solutions. [Accessed: 09-Apr-2022].
+  \
+[6] H. Jeswani and N. Khelurkar, “Radioactive Waste Management,” A review of radioactive waste management, 2015.
+  \
+[7] I. Muscat, “Cyber threats, vulnerabilities, and risks,” Acunetix, 25-Feb-2021. [Online]. Available: https://www.acunetix.com/blog/articles/cyber-threats-vulnerabilities-risks/?msclkid=49a0e335b84d11ec85bbd7d5544f4288. [Accessed: 09-Apr-2022].
+  \
+[8] “Case profile: Davis-Besse Nuclear Power Plant,” Case Profile: Davis-Besse Nuclear Power Plant | Tofino Industrial Security Solution. [Online]. Available: https://www.tofinosecurity.com/why/Case-Profile-Davis-Besse-Nuclear-Power-Plant. [Accessed: 09-Apr-2022].
+  \
 [9] “Products,” Products | Tofino Industrial Security Solution. [Online]. Available: https://www.tofinosecurity.com/products/overview. [Accessed: 09-Apr-2022].
 
 
