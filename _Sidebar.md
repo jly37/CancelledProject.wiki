@@ -2,14 +2,14 @@
 [Introduction](#introduction)
 
 [The Plant Process](#the-plant-process-1)
-> [Nuclear Waste Facility](#nuclear-waste-facility)  \
-> [Nuclear Waste Types](#nuclear-waste-types)  \
-> [Nuclear Waste Processing](#nuclear-waste-processing)  \
+1.  [Nuclear Waste Facility](#nuclear-waste-facility)  \
+2. [Nuclear Waste Types](#nuclear-waste-types)  \
+3. [Nuclear Waste Processing](#nuclear-waste-processing) 
 
 [Plant Assessment: Risk and Vulnerabilities](plant-assessment-risks-and-vulnerabilities)
-> [Cyber Threats](#cyber-threats)  \
-> [Risks](#risks)  \
-> [Vulnerabilities](#vulnerabilities)  \
+1. [Cyber Threats](#cyber-threats)  \
+2. [Risks](#risks)  \
+3. [Vulnerabilities](#vulnerabilities)  
 
 [A Case Study: David-Besse Nuclear Power Plant](#a-case-study-david-besse-nuclear-power-plant)
 
