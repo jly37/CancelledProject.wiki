@@ -2,10 +2,12 @@
 ### [Introduction](#introduction-1)
 ### [The Plant Process](#the-plant-process-1)
 *  #### [Nuclear Waste Facility](#nuclear-waste-facility-1)
-*  #### [Nuclear Waste Types](nuclear-waste-types-1)
-*  #### [Nuclear Waste Processing](nuclear-waste-processing-1)
-### [Plant Assessment]
-### [Risks and Vulnerabilities]
+*  #### [Nuclear Waste Types](#nuclear-waste-types-1)
+*  #### [Nuclear Waste Processing](#nuclear-waste-processing-1)
+### [Plant Assessment: Risk and Vulnerabilities](plant-assessment:-risks-and-vulnerabilities)
+*  #### [Cyber Threats](#cyber-threats-1)
+*  #### [Risks](#risks-1)
+*  #### [Vulnerabilities](#vulnerabilities-1)
 ### [Real Life Example]
 ### [Countermeasures]
 ### [Secure Architecture]
@@ -43,4 +45,16 @@ This gaseous waste undergoes a filtration process, a compression process, leavin
  
 Solid waste is produced from the byproduct of the liquid waste disposal process or from actual physical waste that is used in a nuclear energy process plant like rags, clothes, and tools. In the process of low solids liquid waste management, when the waste undergoes the ion exchange it uses a form of resin which is a liquid-like substance that after the interaction of ions between itself and the liquid waste, absorbs and becomes a salt-like solid. This resin is reused in the liquid waste process cycle but some parts of the resin become unusable after the reuse of many cycles. This unusable resin will also be a form of solid waste that like the tools, rags, and clothes is put into a drum and sent out to a burying site set by a government agency. [6]
 
+## Plant Assessment: Risks and Vulnerabilities
 
+### Cyber Threats
+
+A threat or cyber threat refers to a cybersecurity circumstance or event with the potential to cause physical, environmental, or financial harm. There are many different types of threats including social engineering or phishing attacks to targeted state-funded attacks that lead to an attacker installing a trojan, worm, or virus to compromise the system. Examples of some of the things an attacker may try to do are stealing private organizational information, political activists (hacktivists) trying to perform some type of sabotage or service/plant disruption or holding your system hostage until a ransom is paid. Compromising the systems or data of any nuclear facility could cause a lot of damage and therefore the highest efforts should be placed on mitigating all vulnerabilities and risks. [7]
+
+### Risks
+
+A risk is a combination of a threat probability and loss/impact. This loss/impact is usually in terms of financial damage but could also mean safety and/or environmental damage. The potential financial damage of a particular vulnerability must be weighed against the cost involved with protecting that vulnerability. About nuclear waste management, the cost of the potential damage of systems malfunctioning and or loss of control could be catastrophic, so mitigating as many vulnerabilities as possible should be of the highest priority. [7]
+
+### Vulnerabilities
+
+A vulnerability is an inherent weakness in a device or system that can be targeted and exploited. These exploitable features need to be protected to properly secure the network. Vulnerabilities make threat outcomes possible and even more dangerous. An attacker could potentially use one vulnerability to exploit other vulnerabilities to do more damage by accessing more systems, privilege escalation, etc... Some examples of common vulnerabilities are SQL Injections, Cross-site Scripting, server misconfigurations, and sensitive data transmitted in plain text. [7]
