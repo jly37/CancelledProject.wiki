@@ -8,11 +8,11 @@
 * [Cyber Threats](#cyber-threats-1)
 * [Risks](#risks-1)
 * [Vulnerabilities](#vulnerabilities-1)
-#### [Real Life Example]
-#### [Countermeasures]
-#### [Secure Architecture]
-#### [Conclusion]
-#### [References]
+#### [A Case Study: David-Besse Nuclear Power Plant](#a-case-study-david-besse-nuclear-power-plant-1)
+#### [Countermeasures and Solutions](#countermeasures-and-solutions-1)
+#### [Secure Network Architecture](#secure-network-architecture-1)
+#### [Conclusion](#conclusion-1)
+#### [References](#references-1)
 
 ## Introduction
 
@@ -58,3 +58,40 @@ A risk is a combination of a threat probability and loss/impact. This loss/impac
 ### Vulnerabilities
 
 A vulnerability is an inherent weakness in a device or system that can be targeted and exploited. These exploitable features need to be protected to properly secure the network. Vulnerabilities make threat outcomes possible and even more dangerous. An attacker could potentially use one vulnerability to exploit other vulnerabilities to do more damage by accessing more systems, privilege escalation, etc... Some examples of common vulnerabilities are SQL Injections, Cross-site Scripting, server misconfigurations, and sensitive data transmitted in plain text. [7]
+
+### A Case Study: David-Besse Nuclear Power Plant
+
+The example of the Davis-Besse Nuclear Power in Ohio exemplified a potential risk and vulnerability within a nuclear power plant that could have had dangerous ramifications. This power plant 2003 used a Bastion model of defense which is described as a single point of entry protected by a firewall that was placed between the external internet and the IT network and another firewall between the IT and OT networks. So by bypassing the firewalls the attacker would have access to the whole OT and IT network of the nuclear power plant. [8]
+ 
+On January 25, 2003, the nuclear power plant was under maintenance so most of the staff members were away and the plant processes were not in function. The servers that were running in the process plant were Microsoft SQL Server 2000. The SQL slammer worm was a self-propagating malware that spread throughout the internet. One of the software consulting firms had a direct T1 connection that had access to the plant network that bypassed the firewall. This worm then initiated multiple DoS attacks on the network and the Safety Parameter Display System and the Plant Process Computer were unavailable for 5 hours. Luckily, the day that this attack occurred was a maintenance day and there were no casualties but on any other day, this attack could have led to far more serious consequences. [8]
+
+### Countermeasures and Solutions
+
+This incident showcases the importance of proper standardized procedures and rules that need to be implemented for a cyber-safe environment. This applies more so in an industrial setting because of the dangerous materials and processes that are being used in these environments. The implemented solutions for this plant in 2003 would have been to:
+Document all external connections (IEC 62443-2-5)
+Apply security patches for the SQL server vulnerability (IEC 62443-2-3)
+Install a firewall between the control network and enterprise network (IEC 62443-3-1 or 3?)
+Monitor incoming traffic to the control network and filter to the same standard as the corporate firewall (IEC 62443-3-1 or 3?)
+Add requirements for security patches to computer systems within acceptable time frames (IEC 62443-2-3)
+
+### Secure Network Architecture
+
+A network diagram that could have been adopted to be implemented into the power plant could have been the Tofino Zone Level Security model. This model developed by the Tofino Security company follows the IEC 62443-3-2 standard to create and separate the network into specific security zones. With the defense in-depth mentality, it is easier and safer to monitor and control the traffic between the different zones. The Tofino Zone Level Security also places network traffic monitors in front of each zone to identify potential dangers and attacks that could be going on within the plant. This type of model is useful because if an attack like the slammer worm occurred again since the attack would require infection of the device initially, the network sniffers placed in front of each zone can isolate the zone from other zones and then contain the attacks that are occurring to the one zone only, limiting further damages across the network, and ease in restoring the zone that was compromised. [9]
+
+### Conclusion
+
+Nuclear process plants have been seen as huge threats to our safety. Although this is partially true, because of its dangerous nature if systems fail, there is a higher standard than nuclear plants must meet. As a result, there have only been two major reactor incidents in nuclear power plants: Chernobyl and Fukushima Daiichi. Both of these nuclear power plants have had casualties due to OT errors and not due to cyber-attacks. However, being oblivious because no attacks have happened yet is a misguided belief in securing nuclear power plants. By outlining the process of waste management and a related cyber incident, it can be easier to imagine the potential damages that it can create with a cyber-attack. The network diagram is a solid foundation for nuclear power plants to build upon their IT and OT infrastructure to better protect their plant against the dangers of mistreated nuclear waste.
+
+### References
+
+[1] “Nuclear power is the most reliable energy source and it's not even close,” Energy.gov. [Online]. Available: https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close#:~:text=As%20you%20can%20see%2C%20nuclear,the%20time%20during%20the%20year. [Accessed: 09-Apr-2022].
+[2] “U.S. Energy Information Administration - EIA - independent statistics and analysis,” Nuclear power plants - U.S. Energy Information Administration (EIA). [Online]. Available: https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php#:~:text=Nuclear%20power%20 plants%20heat%20 water,form%20smaller%20atoms%2C%20releasing%20energy. [Accessed: 09-Apr-2022].
+[3] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].
+[4] “Radioactive Waste Management | Nuclear Waste Disposal - World Nuclear Association,” World Nuclear Association. [Online]. Available: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-wastes/radioactive-waste-management.aspx. [Accessed: 09-Apr-2022].
+[5] “Liquid radioactive waste,” Liquid Radioactive Waste - an overview | ScienceDirect Topics. [Online]. Available: https://www.sciencedirect.com/topics/engineering/liquid-radioactive-waste#:~:text=RAW%20of%20nuclear%20energy%20sector&text=The%20main%20sources%20of%20primary,regeneration%20and%20spent%20decontamination%20solutions. [Accessed: 09-Apr-2022].
+[6] H. Jeswani and N. Khelurkar, “Radioactive Waste Management,” A review of radioactive waste management, 2015.
+[7] I. Muscat, “Cyber threats, vulnerabilities, and risks,” Acunetix, 25-Feb-2021. [Online]. Available: https://www.acunetix.com/blog/articles/cyber-threats-vulnerabilities-risks/?msclkid=49a0e335b84d11ec85bbd7d5544f4288. [Accessed: 09-Apr-2022].
+[8] “Case profile: Davis-Besse Nuclear Power Plant,” Case Profile: Davis-Besse Nuclear Power Plant | Tofino Industrial Security Solution. [Online]. Available: https://www.tofinosecurity.com/why/Case-Profile-Davis-Besse-Nuclear-Power-Plant. [Accessed: 09-Apr-2022].
+[9] “Products,” Products | Tofino Industrial Security Solution. [Online]. Available: https://www.tofinosecurity.com/products/overview. [Accessed: 09-Apr-2022].
+
+
