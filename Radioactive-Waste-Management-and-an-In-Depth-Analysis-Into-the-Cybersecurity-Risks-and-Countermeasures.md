@@ -1,6 +1,6 @@
 ## Introduction
 
-Nuclear power is the most reliable and efficient method of producing energy for our society. These power plants don’t require much maintenance and the fuel cells can last much longer than alternative energy power plants. In 60 years, a single nuclear power plant can produce 1 gigawatt of electricity. In comparison, it would require a coal powered plant double the time to generate the same amount of electricity. This efficiency in time, resources, and manpower are why nuclear power plants are the leading source of renewable energy. [[1]](#energy-gov)
+Nuclear power is the most reliable and efficient method of producing energy for our society. These power plants don’t require much maintenance and the fuel cells can last much longer than alternative energy power plants. In 60 years, a single nuclear power plant can produce 1 gigawatt of electricity. In comparison, it would require a coal powered plant double the time to generate the same amount of electricity. This efficiency in time, resources, and manpower are why nuclear power plants are the leading source of renewable energy. [[1]](#references)
  
 Nuclear power plants have various instruments and processes to produce energy but the core concept is identical. Nuclear power plants use steam to turn turbines that generate electricity. The heat that is generated when nuclear fission occurs is used to boil water that creates steam which powers turbines. Nuclear fission is the process of breaking down atoms which releases heat. Nuclear power plants store this heat to convert water into steam. The way that nuclear fission occurs is in the reactor with radioactive material as its fuel. This fuel is created into rods which are stacked together and placed into the water to undergo nuclear fission. [2] After the continual use of these fuel rods, they become highly radioactive and need to be disposed of properly as they have detrimental environmental and health ramifications if misplaced or mistreated. 
 
@@ -70,7 +70,7 @@ Nuclear process plants have been seen as huge threats to our safety. Although th
 
 ## References
 
-### [1] “Nuclear power is the most reliable energy source and it's not even close,” Energy.gov. [Online]. Available: https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close#:~:text=As%20you%20can%20see%2C%20nuclear,the%20time%20during%20the%20year. [Accessed: 09-Apr-2022].
+[1] “Nuclear power is the most reliable energy source and it's not even close,” Energy.gov. [Online]. Available: https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close#:~:text=As%20you%20can%20see%2C%20nuclear,the%20time%20during%20the%20year. [Accessed: 09-Apr-2022].
 
 [2] “U.S. Energy Information Administration - EIA - independent statistics and analysis,” Nuclear power plants - U.S. Energy Information Administration (EIA). [Online]. Available: https://www.eia.gov/energyexplained/nuclear/nuclear-power-plants.php#:~:text=Nuclear%20power%20 plants%20heat%20 water,form%20smaller%20atoms%2C%20releasing%20energy. [Accessed: 09-Apr-2022].
 
