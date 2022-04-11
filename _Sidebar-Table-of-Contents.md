@@ -1,10 +1,9 @@
 # Table of Contents
 ## Introduction
 ## The Plant Process
-## Plant Assessment
-## Risks and Vulnerabilities
-## Real Life Example
-## Countermeasures
+## Plant Assessment: Risks and Vulnerabilities
+## A Case Study: David-Besse Nuclear Power Plant
+## Countermeasures and Solutions
 ## Secure Architecture
 ## Conclusion
-## [References](https://github.com/jly37/ChocolateBarsAndCigars/wiki/References)
+## References
