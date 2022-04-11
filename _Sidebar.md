@@ -1,12 +1,12 @@
 ## Table of Contents
 [Introduction](#introduction)
 
-[The Plant Process](#the-plant-process)  \
+[The Plant Process](#the-plant-process)
 1.  [Nuclear Waste Facility](#nuclear-waste-facility)  
 2. [Nuclear Waste Types](#nuclear-waste-types)  
 3. [Nuclear Waste Processing](#nuclear-waste-processing) 
 
-[Plant Assessment: Risk and Vulnerabilities](plant-assessment-risks-and-vulnerabilities-1)
+[Plant Assessment: Risk and Vulnerabilities](plant-assessment-risks-and-vulnerabilities)
 1. [Cyber Threats](#cyber-threats)  
 2. [Risks](#risks)  
 3. [Vulnerabilities](#vulnerabilities)  
