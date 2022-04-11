@@ -1,19 +1,3 @@
-### Table of Contents
-#### [Introduction](#introduction-1)
-#### [The Plant Process](#the-plant-process-1)
-* [Nuclear Waste Facility](#nuclear-waste-facility-1)
-* [Nuclear Waste Types](#nuclear-waste-types-1)
-* [Nuclear Waste Processing](#nuclear-waste-processing-1)
-#### [Plant Assessment: Risk and Vulnerabilities](plant-assessment-risks-and-vulnerabilities)
-* [Cyber Threats](#cyber-threats-1)
-* [Risks](#risks-1)
-* [Vulnerabilities](#vulnerabilities-1)
-#### [A Case Study: David-Besse Nuclear Power Plant](#a-case-study-david-besse-nuclear-power-plant-1)
-#### [Countermeasures and Solutions](#countermeasures-and-solutions-1)
-#### [Secure Network Architecture](#secure-network-architecture-1)
-#### [Conclusion](#conclusion-1)
-#### [References](#references-1)
-
 ## Introduction
 
 Nuclear power is the most reliable and efficient method of producing energy for our society. These power plants don’t require much maintenance and the fuel cells can last much longer than alternative energy power plants. In 60 years, a single nuclear power plant can produce 1 gigawatt of electricity. In comparison, it would require a coal powered plant double the time to generate the same amount of electricity. This efficiency in time, resources, and manpower are why nuclear power plants are the leading source of renewable energy. [1]
