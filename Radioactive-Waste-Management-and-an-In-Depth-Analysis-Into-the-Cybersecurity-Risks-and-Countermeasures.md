@@ -1,6 +1,6 @@
 # Table of Contents
-### [Introduction](#introduction-2)
-### [The Plant Process](#the-plant-process-2)
+### [Introduction](#introduction-1)
+### [The Plant Process](#the-plant-process-1)
 ### [Plant Assessment]
 ### [Risks and Vulnerabilities]
 ### [Real Life Example]
