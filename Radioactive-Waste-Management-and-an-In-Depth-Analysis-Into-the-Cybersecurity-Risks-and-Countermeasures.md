@@ -1,4 +1,4 @@
-###Table of Contents
+### Table of Contents
 [Introduction](#introduction-1)
 [The Plant Process](#the-plant-process-1)
 *  #### [Nuclear Waste Facility](#nuclear-waste-facility-1)
